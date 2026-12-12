@@ -1,0 +1,82 @@
+[
+    {
+        "id": "P001",
+        "nome": "Anel Dourado Elegance",
+        "categoria": "Anéis",
+        "descricao": "Anel delicado com acabamento dourado.",
+        "preco": "149.90",
+        "estoque": 10
+    },
+    {
+        "id": "P002",
+        "nome": "Brinco Golden Shine",
+        "categoria": "Brincos",
+        "descricao": "Brinco sofisticado para ocasiões especiais.",
+        "preco": "89.90",
+        "estoque": 15
+    },
+    {
+        "id": "P003",
+        "nome": "Colar Aura",
+        "categoria": "Colares",
+        "descricao": "Colar elegante com design minimalista.",
+        "preco": "129.90",
+        "estoque": 12
+    },
+    {
+        "id": "P004",
+        "nome": "Gargantilha Lumi",
+        "categoria": "Gargantilhas",
+        "descricao": "Gargantilha delicada com brilho especial.",
+        "preco": "119.90",
+        "estoque": 8
+    },
+    {
+        "id": "P005",
+        "nome": "Relógio Silver Classic",
+        "categoria": "Relógios",
+        "descricao": "Relógio moderno com acabamento prateado.",
+        "preco": "249.90",
+        "estoque": 7
+    },
+    {
+        "id": "P006",
+        "nome": "Pulseira Royal",
+        "categoria": "Pulseiras",
+        "descricao": "Pulseira sofisticada para complementar seu visual.",
+        "preco": "99.90",
+        "estoque": 14
+    },
+    {
+        "id": "P007",
+        "nome": "Bolsa Milano",
+        "categoria": "Bolsas",
+        "descricao": "Bolsa elegante para o dia a dia.",
+        "preco": "329.90",
+        "estoque": 5
+    },
+    {
+        "id": "P008",
+        "nome": "Sapato Classic",
+        "categoria": "Sapatos",
+        "descricao": "Sapato feminino com design refinado.",
+        "preco": "279.90",
+        "estoque": 6
+    },
+    {
+        "id": "P009",
+        "nome": "Óculos Black Diamond",
+        "categoria": "Óculos",
+        "descricao": "Óculos de design moderno e sofisticado.",
+        "preco": "189.90",
+        "estoque": 9
+    },
+    {
+        "id": "P35452F",
+        "nome": "Anel com pedras",
+        "categoria": "Anéis",
+        "descricao": "",
+        "preco": "123.00",
+        "estoque": 10
+    }
+]
